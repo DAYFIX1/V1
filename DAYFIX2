@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Soporte Técnico Empresarial CDMX</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: white;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 25px;
+      background: #22c55e;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #020617;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>💻 Soporte Técnico Empresarial en CDMX</h1>
+  <p>Evita pérdidas de información, fallas de red y problemas críticos en tu empresa</p>
+  <p>✔ Atención rápida | ✔ Soporte remoto y en sitio | ✔ Planes desde $7,000 MXN</p>
+  <a class="btn" href="https://wa.me/525638569341" target="_blank">📲 Contactar por WhatsApp</a>
+</header>
+
+<section>
+  <h2>🚨 Problemas que resolvemos</h2>
+
+  <div class="card">❌ Equipos lentos o fallando constantemente</div>
+  <div class="card">❌ Pérdida de información importante</div>
+  <div class="card">❌ Redes inestables o mal configuradas</div>
+  <div class="card">❌ Falta de respaldo y seguridad</div>
+</section>
+
+<section>
+  <h2>🛠️ Servicios</h2>
+
+  <div class="card">🔧 Soporte técnico empresarial</div>
+  <div class="card">🔐 Ciberseguridad (hardening basado en ISO 27001)</div>
+  <div class="card">🌐 Redes (Ubiquiti, Cisco, Cambium, Hillstone)</div>
+  <div class="card">💾 Servidores NAS (Synology)</div>
+  <div class="card">🔄 Migración sin pérdida de información</div>
+  <div class="card">☁️ Respaldos y recuperación de datos</div>
+</section>
+
+<section>
+  <h2>💼 ¿Por qué trabajar conmigo?</h2>
+
+  <div class="card">
+    No solo soluciono problemas.<br><br>
+    Ayudo a prevenir pérdidas económicas causadas por fallas tecnológicas.<br><br>
+    ✔ Experiencia como Gerente de Soporte Técnico<br>
+    ✔ Atención personalizada<br>
+    ✔ Soluciones reales, no temporales
+  </div>
+</section>
+
+<section>
+  <h2>💰 Planes</h2>
+
+  <div class="card">
+    📦 Básico: desde $7,000 MXN/mes<br>
+    ✔ Soporte remoto<br>
+    ✔ Mantenimiento preventivo
+  </div>
+
+  <div class="card">
+    📦 Empresarial<br>
+    ✔ Soporte en sitio + remoto<br>
+    ✔ Administración de red<br>
+    ✔ Seguridad y respaldos
+  </div>
+</section>
+
+<section>
+  <h2>📲 Contacto</h2>
+
+  <div class="card">
+    📧 ocadiz960108@gmail.com<br>
+    📱 5638569341<br>
+    📍 Ciudad de México<br><br>
+    <a class="btn" href="https://wa.me/525638569341" target="_blank">Enviar WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Soporte Técnico Empresarial CDMX</p>
+</footer>
+
+</body>m
+</html>
